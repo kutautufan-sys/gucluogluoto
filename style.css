@@ -1,0 +1,901 @@
+/* ===========================
+   GÜÇLÜOĞLU OTO SERVİS
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0b0b0b;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff6b00;
+    border-radius:20px;
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(0,0,0,.45);
+
+backdrop-filter:blur(15px);
+
+z-index:999;
+
+transition:.4s;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+}
+
+.logo img{
+
+height:65px;
+
+}
+
+nav ul{
+
+display:flex;
+
+gap:35px;
+
+list-style:none;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+color:#ff6b00;
+
+}
+
+.btn-nav{
+
+padding:14px 28px;
+
+background:#ff6b00;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:10px;
+
+transition:.4s;
+
+}
+
+.btn-nav:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 0 25px rgba(255,107,0,.5);
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero-bg{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+filter:brightness(.35);
+
+animation:zoomHero 14s linear infinite;
+
+}
+
+.overlay{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(
+90deg,
+rgba(0,0,0,.85),
+rgba(0,0,0,.45)
+);
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+width:85%;
+
+max-width:1300px;
+
+margin:auto;
+
+}
+
+.mini{
+
+color:#ff6b00;
+
+letter-spacing:4px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+.hero h1{
+
+font-size:95px;
+
+line-height:100px;
+
+font-weight:800;
+
+margin-bottom:25px;
+
+max-width:700px;
+
+text-transform:uppercase;
+
+}
+
+.desc{
+
+font-size:20px;
+
+color:#cfcfcf;
+
+line-height:35px;
+
+max-width:650px;
+
+margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.primary{
+
+padding:18px 38px;
+
+background:#ff6b00;
+
+border-radius:12px;
+
+text-decoration:none;
+
+color:white;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.primary:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 0 30px rgba(255,107,0,.6);
+
+}
+
+.secondary{
+
+padding:18px 38px;
+
+border:2px solid #ff6b00;
+
+border-radius:12px;
+
+text-decoration:none;
+
+color:white;
+
+transition:.4s;
+
+}
+
+.secondary:hover{
+
+background:#ff6b00;
+
+}
+
+/* HERO FOTOĞRAF ANİMASYONU */
+
+@keyframes zoomHero{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}/*=========================
+    İSTATİSTİKLER
+==========================*/
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    padding:90px 8%;
+    background:#111;
+}
+
+.stats div{
+    background:#181818;
+    padding:45px;
+    border-radius:18px;
+    text-align:center;
+    transition:.4s;
+    border:1px solid rgba(255,107,0,.15);
+}
+
+.stats div:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(255,107,0,.25);
+    border-color:#ff6b00;
+}
+
+.stats h2{
+    font-size:55px;
+    color:#ff6b00;
+    margin-bottom:10px;
+}
+
+.stats p{
+    color:#bdbdbd;
+}
+
+/*=========================
+    HİZMETLER
+==========================*/
+
+.services{
+    padding:120px 8%;
+    background:#0d0d0d;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.title h2{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.title p{
+    color:#bdbdbd;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:#171717;
+    border-radius:20px;
+    padding:45px 35px;
+    transition:.4s;
+    border:1px solid rgba(255,107,0,.15);
+    position:relative;
+    overflow:hidden;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    background:rgba(255,107,0,.08);
+    border-radius:50%;
+    top:-130px;
+    right:-130px;
+    transition:.5s;
+}
+
+.card:hover::before{
+    transform:scale(2);
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    border-color:#ff6b00;
+    box-shadow:0 25px 45px rgba(255,107,0,.25);
+}
+
+.card i{
+    font-size:55px;
+    color:#ff6b00;
+    margin-bottom:25px;
+}
+
+.card h3{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#bdbdbd;
+    line-height:30px;
+}
+/*=========================
+      GALERİ
+=========================*/
+
+.gallery{
+    padding:120px 8%;
+    background:#090909;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    grid-auto-rows:250px;
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:18px;
+    cursor:pointer;
+    transition:.5s;
+    border:2px solid transparent;
+}
+
+.gallery-grid img:nth-child(1){
+    grid-row:span 2;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+    border-color:#ff6b00;
+    box-shadow:0 25px 45px rgba(255,107,0,.35);
+    filter:brightness(.75);
+}
+
+/*=========================
+      HAKKIMIZDA
+=========================*/
+
+.about{
+    padding:120px 8%;
+    background:#101010;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:22px;
+    transition:.5s;
+}
+
+.about-image img:hover{
+    transform:scale(1.03);
+}
+
+.about-text h2{
+    font-size:48px;
+    margin-bottom:25px;
+}
+
+.about-text p{
+    color:#c7c7c7;
+    line-height:34px;
+    margin-bottom:25px;
+}
+
+.about ul{
+    list-style:none;
+}
+
+.about li{
+    margin-bottom:18px;
+    font-size:18px;
+}
+
+/*=========================
+      İLETİŞİM
+=========================*/
+
+.contact{
+    padding:120px 8%;
+    background:#0c0c0c;
+}
+
+.contact-box{
+    max-width:900px;
+    margin:auto;
+    background:#181818;
+    border-radius:25px;
+    padding:70px;
+    text-align:center;
+    border:1px solid rgba(255,107,0,.15);
+}
+
+.contact-box h2{
+    font-size:46px;
+    margin-bottom:25px;
+}
+
+.contact-box p{
+    color:#cfcfcf;
+    margin:18px 0;
+    font-size:18px;
+}
+
+.contact-box a{
+    display:inline-block;
+    margin-top:35px;
+    background:#25D366;
+    color:#fff;
+    text-decoration:none;
+    padding:18px 40px;
+    border-radius:12px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.contact-box a:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 40px rgba(37,211,102,.35);
+}
+
+/*=========================
+      FOOTER
+=========================*/
+
+footer{
+    background:#050505;
+    padding:60px 8%;
+    text-align:center;
+    border-top:1px solid rgba(255,107,0,.15);
+}
+
+footer p{
+    color:#999;
+    font-size:15px;
+}
+
+/*=========================
+      RESPONSIVE
+=========================*/
+
+@media(max-width:1100px){
+
+.hero h1{
+    font-size:60px;
+    line-height:70px;
+}
+
+.service-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.gallery-grid{
+    grid-template-columns:1fr 1fr;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+nav ul{
+    display:none;
+}
+
+.hero h1{
+    font-size:42px;
+    line-height:50px;
+}
+
+.desc{
+    font-size:16px;
+    line-height:28px;
+}
+
+.hero-buttons{
+    flex-direction:column;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.service-grid{
+    grid-template-columns:1fr;
+}
+
+.gallery-grid{
+    grid-template-columns:1fr;
+}
+
+.gallery-grid img:nth-child(1){
+    grid-row:auto;
+}
+
+.contact-box{
+    padding:35px 25px;
+}
+
+.about-text h2,
+.title h2{
+    font-size:36px;
+}
+
+}/* ===========================
+   PREMIUM EFEKTLER
+=========================== */
+
+/* Navbar Scroll */
+
+nav.active{
+    padding:12px 8%;
+    background:#050505;
+    box-shadow:0 10px 35px rgba(0,0,0,.45);
+}
+
+
+/* Hero Yazısı */
+
+.hero h1 span{
+    color:#ff6b00;
+}
+
+
+/* Buton Parlama */
+
+.primary,
+.btn-nav{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.primary::before,
+.btn-nav::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.35),
+transparent
+);
+
+transition:.7s;
+
+}
+
+.primary:hover::before,
+.btn-nav:hover::before{
+
+left:120%;
+
+}
+
+
+/* Kart Glow */
+
+.card{
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.card:hover{
+
+box-shadow:
+0 20px 45px rgba(255,107,0,.25),
+0 0 25px rgba(255,107,0,.25);
+
+}
+
+
+/* Fotoğraf Hover */
+
+.gallery-grid img{
+
+transition:.45s;
+
+}
+
+.gallery-grid img:hover{
+
+transform:scale(1.05) rotate(.5deg);
+
+}
+
+
+/* Hakkımızda */
+
+.about-image{
+
+overflow:hidden;
+
+border-radius:22px;
+
+}
+
+.about-image img:hover{
+
+transform:scale(1.08);
+
+}
+
+
+/* İletişim */
+
+.contact-box{
+
+backdrop-filter:blur(15px);
+
+}
+
+
+/* Footer */
+
+footer{
+
+background:#030303;
+
+}
+
+footer p{
+
+letter-spacing:1px;
+
+}
+
+
+/* WhatsApp */
+
+.whatsapp{
+
+position:fixed;
+
+right:25px;
+
+bottom:95px;
+
+width:65px;
+
+height:65px;
+
+background:#25D366;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:34px;
+
+color:white;
+
+text-decoration:none;
+
+box-shadow:0 0 25px rgba(37,211,102,.45);
+
+animation:float 2.2s infinite;
+
+z-index:999;
+
+}
+
+.whatsapp:hover{
+
+transform:scale(1.1);
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* Yukarı Çık */
+
+.top-btn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+background:#ff6b00;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:24px;
+
+cursor:pointer;
+
+opacity:0;
+
+pointer-events:none;
+
+transition:.4s;
+
+z-index:999;
+
+}
+
+.top-btn.show{
+
+opacity:1;
+
+pointer-events:auto;
+
+}
+
+.top-btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 0 25px rgba(255,107,0,.5);
+
+}
